@@ -3,7 +3,7 @@
 Synchronous file I/O for [Goose](https://github.com/aardappel/goose): raw file
 handles, buffered readers and writers, and borrowed line reads.
 
-**[API reference and examples](API.md)** · [CI](https://github.com/sstadick/goose-io/actions/workflows/ci.yml)
+**[Usage guide](https://sstadick.github.io/gooseverse/goose-io/) · [API reference](https://sstadick.github.io/gooseverse/goose-io/api/)** · [CI](https://github.com/sstadick/goose-io/actions/workflows/ci.yml)
 
 ## Get started
 
