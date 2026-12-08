@@ -42,8 +42,8 @@ goose build main.goose --cc clang -O2 -o demo
 ```
 
 Use a Goose compiler with package `c_headers` support. CI pins
-[`1838de45`](https://github.com/aardappel/goose/commit/1838de45b8823cac6c3e02a431f0134012212d39)
-(`goose v2026.4-86-g1838de4`, runtime `68cc5acec0ef`), built Debug with
+[`052dc6ff`](https://github.com/aardappel/goose/commit/052dc6ff8d749decc0346ee1bb73dc2772385115)
+(`goose v2026.6`, runtime `7dae532b125a`), built Debug with
 `GOOSE_BUILTIN_LIBS` empty; the v2026.3 release is too old. No `--include` flag
 or separate library build is needed. The import follows `main`; use a full
 commit SHA instead for a reproducible dependency. The API is early and may change.
